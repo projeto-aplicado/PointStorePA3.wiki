@@ -8,9 +8,9 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 ## 1. 09/03/2018
 - [x]  Desenvolvimento do Backlog - Juan, Romulo e Arley
 - [x]  Documentação de Requisitos - Arley, Romulo e Juan
-- [x]  Criação das Sprints e Distribuição de Atividades
-- [ ]  Validação dos campos - MOBILE
-- [ ]  Validação dos campos - WEB
+- [x]  Criação das Sprints e Distribuição de Atividades - Arley, Romulo e Juan
+- [ ]  Validação dos campos (MOBILE) - Arley e Juan
+- [ ]  Validação dos campos (WEB) - Romulo
 ***
 
 
