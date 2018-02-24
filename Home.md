@@ -24,7 +24,7 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 - [ ]  Reajuste de integração do Backend com o web - Romulo
 - [ ]  Validacao dos campos da entidade vendas (web) - Romulo
 - [ ]  Validação dos campos da entidade vendas (mobile) - Arley e Juan 
-- [ ]  Validacao dos campos da entidade meus pontos (web) - Romulo
+- [ ]  Validacao dos campos da entidade meus pontos (web) - Arley e Juan
 - [ ]  Validação dos campos da entidade meus pontos (mobile) - Arley e Juan 
 ***
 ## 3. 
