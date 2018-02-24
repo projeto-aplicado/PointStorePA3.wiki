@@ -1,5 +1,5 @@
 Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
-###  Confira no menu ao lado os documentos ->
+###  **Confira no menu ao lado os documentos ->**
 
 
 # Sprints
@@ -9,6 +9,9 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 - [x]  Desenvolvimento do Backlog
 - [x]  Organização do Trello
 - [x]  Documentação de Requisitos
+- [x]  Criação das Sprints e Distribuição de Atividades
+- [ ]  Validação dos campos - MOBILE
+- [ ]  Validação dos campos - WEB
 ***
 
 
