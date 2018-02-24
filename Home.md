@@ -6,9 +6,8 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 
 
 ## 1. 09/03/2018
-- [x]  Desenvolvimento do Backlog
-- [ ]  Organização do Trello
-- [x]  Documentação de Requisitos
+- [x]  Desenvolvimento do Backlog - Juan, Romulo e Arley
+- [x]  Documentação de Requisitos - Arley, Romulo e Juan
 - [x]  Criação das Sprints e Distribuição de Atividades
 - [ ]  Validação dos campos - MOBILE
 - [ ]  Validação dos campos - WEB
