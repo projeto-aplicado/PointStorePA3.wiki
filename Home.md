@@ -16,7 +16,16 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 
 
 
-## 2. 
+## 2. 23/03/2018
+- [ ]  Cadastrar usuario (backend) - Romulo
+- [ ]  Logar (backend) - Romulo
+- [ ]  Alterar senha (backend) - Romulo
+- [ ]  Reajuste de integração do Backend com o mobile - Arley e Juan
+- [ ]  Reajuste de integração do Backend com o web - Romulo
+- [ ]  Validacao dos campos da entidade vendas (web) - Romulo
+- [ ]  Validação dos campos da entidade vendas (mobile) - Arley e Juan 
+- [ ]  Validacao dos campos da entidade meus pontos (web) - Romulo
+- [ ]  Validação dos campos da entidade meus pontos (mobile) - Arley e Juan 
 ***
 ## 3. 
 ***
