@@ -1,21 +1,21 @@
 # Sprints
 
 
-1. ## Sprint1
+## 1.  Sprint1
 * Desenvolvimento do Backlog
 * Documentação de Requisitos
 * Organização do Trello
 
-2. 
+## 2. 
 
-3. 
+## 3. 
 
-4. 
+## 4. 
 
-5.
+## 5.
 
-6.
+## 6.
 
-7.
+## 7.
 
-8.
+## 8.
