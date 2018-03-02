@@ -49,14 +49,14 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 - [ ]
 - [ ]
 ***
-## 6.25/05/2018
+## 6. 25/05/2018
 - [ ]
 - [ ]
 - [ ]
 - [ ]
 - [ ]
 ***
-## 7.08/06/2018
+## 7. 08/06/2018
 - [ ]
 - [ ]
 - [ ]
