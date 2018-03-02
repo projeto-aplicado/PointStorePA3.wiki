@@ -28,14 +28,45 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 - [ ]  Validação dos campos da entidade meus pontos (mobile) - Arley e Juan 
 ***
 ## 3. 
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 ***
-## 4. 
+## 4.
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ] 
 ***
 ## 5.
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 ***
 ## 6.
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 ***
 ## 7.
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 ***
 ## 8.
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 ***
