@@ -2,6 +2,6 @@
 
 2. [Documento de Arquitetura](https://docs.google.com/document/d/1AU8M5N7pxg-q2BAbYD1Dh5M0Oy2vW7UNqhc11rdnEgs/edit?usp=sharing)
 
-3. [Backlog e Sprints](https://docs.google.com/spreadsheets/d/1ggTmNbBy158rgzAS_tW2MLdJG8F8aV-oJfqSCKvdXiY/edit?usp=sharing)
+3. [Backlog ](https://docs.google.com/spreadsheets/d/1ggTmNbBy158rgzAS_tW2MLdJG8F8aV-oJfqSCKvdXiY/edit?usp=sharing)
 
 4. [Manual do Usuário](https://docs.google.com/document/d/13zO4rQ4xPubK7pGRxa6Bvr8_-DqfOIDA7incQXa3bTQ/edit?usp=sharing)
