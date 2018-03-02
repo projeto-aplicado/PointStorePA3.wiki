@@ -5,7 +5,7 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 # Sprints
 
 
-## 1. 09/03/2018
+## 1. 09/03/2018 -DOCUMENTOS
 - [x]  Desenvolvimento do Backlog - Arley, Romulo e Juan
 - [x]  Documentação de Requisitos - Arley, Romulo e Juan
 - [x]  Criação das Sprints e Distribuição de Atividades - Arley, Romulo e Juan
@@ -16,42 +16,43 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 
 
 
-## 2. 23/03/2018
+## 2. 23/03/2018 - MEUS PONTOS
 - [ ]  Cadastrar pontos (backend) - Romulo
 - [ ]  Listar pontos (backend) - Romulo
-- [ ]  validação nos campos (web) - Romulo
-- [ ]  validação nos campos(Mobile) - Juan
 - [ ]  fazer evento no botão cadastrar pontos (mobile) - Arley
 - [ ]  fazer evento no botão cadastrar pontos (web) - Romulo
 - [ ]  Atualizar pontos do usuário (backend) - Romulo
-- [ ]  Insercao das URL no sistema mobile - Arley e Juan
+- [ ]  Insercao das URL no sistema mobile - Juan
 - [ ]  Insercao das URL no sistema web - Romulo
+
  
 ***
-## 3. 13/04/2018
+## 3. 13/04/2018 -  VENDA
 - [ ]  Cadastrar venda backend - Romulo
 - [ ]  Fazer evento no botão cadastro de Venda (web) - Romulo
 - [ ]  Fazer evento no botão cadastro de Venda (mobile) - Juan
 - [ ]  Lista venda backend - Romulo
+- [ ]  Validacao dos campos da entidade vendas (web) - Romulo
+- [ ]  Validação dos campos da entidade vendas (mobile) - Arley
+
+
+***
+## 4. 27/04/2018 - LISTAR ANUNCIO E VALIDACAO DE CAMPOS MEUS PONTOS
 - [ ]  Montar a tela de anúncio com o metodo Listar venda (web) - Romulo
 - [ ]  Montar a tela de anúncio com o metodo Listar venda (mobile) - Arley
-- [ ]  Validacao dos campos da entidade vendas (web) - Romulo
-- [ ]  Validação dos campos da entidade vendas (mobile) - Arley e Juan 
+- [ ]  validação nos campos Meus Pontos (web) - Romulo
+- [ ]  validação nos campos Meus Pontos (mobile) - Juan
+- [ ]  Transicao  da tela Anuncios para Finalizar compra  (web) - Romulo
+- [ ]  Transicao  da tela Anuncios para Finalizar compra  (Mobile) - Juan 
+***
 
 
-***
-## 4. 27/04/2018
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ] 
-***
-## 5. 11/05/2018
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+## 5. 11/05/2018 - FINALIZAR COMPRAR
+- [ ] Listar todas as informações daquele anuncios e informações do vendedor (Web) - Romulo
+- [ ] Listar todas as informações daquele anuncios e informações do vendedor (Mobile) - Arley
+- [ ] Criar programacao para ao clicar no botão finalizar compra (Web) - Romulo
+- [ ] Criar programacao para ao clicar no botão finalizar compra (Mobile) - Juan
+- [ ] Confirmação da compra(backend) - Romulo
 - [ ]
 ***
 ## 6. 25/05/2018
