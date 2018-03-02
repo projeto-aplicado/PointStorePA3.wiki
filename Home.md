@@ -27,7 +27,7 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 - [ ]  Validacao dos campos da entidade meus pontos (web) - Arley e Juan
 - [ ]  Validação dos campos da entidade meus pontos (mobile) - Arley e Juan 
 ***
-## 3. 
+## 3. 13/04/2018
 - [ ]
 - [ ]
 - [ ]
@@ -35,35 +35,28 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 - [ ]
 - [ ]
 ***
-## 4.
+## 4. 27/04/2018
 - [ ]
 - [ ]
 - [ ]
 - [ ]
 - [ ] 
 ***
-## 5.
+## 5. 11/05/2018
 - [ ]
 - [ ]
 - [ ]
 - [ ]
 - [ ]
 ***
-## 6.
+## 6.25/05/2018
 - [ ]
 - [ ]
 - [ ]
 - [ ]
 - [ ]
 ***
-## 7.
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-***
-## 8.
+## 7.08/06/2018
 - [ ]
 - [ ]
 - [ ]
