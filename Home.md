@@ -18,22 +18,27 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 
 ## 2. 23/03/2018
 - [ ]  Cadastrar pontos (backend) - Romulo
-- [ ]  Listar pontos do usuário (backend) - Romulo
+- [ ]  Listar pontos (backend) - Romulo
+- [ ]  validação nos campos (web) - Romulo
+- [ ]  validação nos campos(Mobile) - Juan
+- [ ]  fazer evento no botão cadastrar pontos (mobile) - Arley
+- [ ]  fazer evento no botão cadastrar pontos (web) - Romulo
 - [ ]  Atualizar pontos do usuário (backend) - Romulo
 - [ ]  Insercao das URL no sistema mobile - Arley e Juan
 - [ ]  Insercao das URL no sistema web - Romulo
-- [ ]  Validacao dos campos da entidade vendas (web) - Romulo
-- [ ]  Validação dos campos da entidade vendas (mobile) - Arley e Juan 
-- [ ]  Validacao dos campos da entidade meus pontos (web) - Arley e Juan
-- [ ]  Validação dos campos da entidade meus pontos (mobile) - Arley e Juan 
+ 
 ***
 ## 3. 13/04/2018
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+- [ ]  Cadastrar venda backend - Romulo
+- [ ]  Fazer evento no botão cadastro de Venda (web) - Romulo
+- [ ]  Fazer evento no botão cadastro de Venda (mobile) - Juan
+- [ ]  Lista venda backend - Romulo
+- [ ]  Montar a tela de anúncio com o metodo Listar venda (web) - Romulo
+- [ ]  Montar a tela de anúncio com o metodo Listar venda (mobile) - Arley
+- [ ]  Validacao dos campos da entidade vendas (web) - Romulo
+- [ ]  Validação dos campos da entidade vendas (mobile) - Arley e Juan 
+
+
 ***
 ## 4. 27/04/2018
 - [ ]
