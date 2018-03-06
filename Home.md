@@ -11,7 +11,7 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 - [x]  Criação das Sprints e Distribuição de Atividades - Arley, Romulo e Juan
 - [x]  Validação dos campos da Entidade Usuário (MOBILE) - Arley e Juan 
 - [x]  Validação dos campos da Entidade Usuário (WEB) - Romulo
-- [ ]  Documento de Arquitetura (Atualizado) - Juan, Romulo e Arley
+- [x]  Documento de Arquitetura (Atualizado) - Juan, Romulo e Arley
 ***
 
 
