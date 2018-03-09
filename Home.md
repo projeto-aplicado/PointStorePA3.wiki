@@ -5,7 +5,7 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 # Sprints
 
 
-## 1. 09/03/2018 -DOCUMENTOS
+## 1. 09/03/2018 -DOCUMENTOS NOTA 10,10 ,9.5
 - [x]  Desenvolvimento do Backlog - Arley, Romulo e Juan
 - [x]  Documentação de Requisitos - Arley, Romulo e Juan
 - [x]  Criação das Sprints e Distribuição de Atividades - Arley, Romulo e Juan
