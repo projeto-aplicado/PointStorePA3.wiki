@@ -25,6 +25,10 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 - [x]  Inserção das URL (MEUS PONTOS) no sistema mobile - Juan
 - [x]  Inserção das URL (MEUS PONTOS) no sistema web - Romulo
 - [x]  Fazer evento no botão cadastro de Venda (mobile) - Juan // Tarefa Adiantanda da Sprint 3
+* Criar o Service
+* Criar o Adapter
+* Criar a Programação da tela no Java
+
 - [x]  Inserção de Cadastrar Vendas no Navigation Drawler Funcionando (mobile) - Juan
 
  
@@ -55,7 +59,6 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 - [ ] Criar programacao para ao clicar no botão finalizar compra (Web) - Romulo
 - [ ] Criar programacao para ao clicar no botão finalizar compra (Mobile) - Juan
 - [ ] Confirmação da compra(backend) - Romulo
-- [ ]
 ***
 ## 6. 25/05/2018
 - [ ]
