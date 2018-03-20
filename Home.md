@@ -17,20 +17,22 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 
 
 ## 2. 23/03/2018 - MEUS PONTOS
-- [ ]  Cadastrar pontos (backend) - Romulo
-- [ ]  Listar pontos (backend) - Romulo
+- [x]  Cadastrar pontos (backend) - Romulo
+- [x]  Listar pontos (backend) - Romulo
 - [x]  fazer evento no botão cadastrar pontos (mobile) - Arley
-- [ ]  fazer evento no botão cadastrar pontos (web) - Romulo
-- [ ]  Atualizar pontos do usuário (backend) - Romulo
-- [ ]  Insercao das URL no sistema mobile - Juan
-- [ ]  Insercao das URL no sistema web - Romulo
+- [x]  fazer evento no botão cadastrar pontos (web) - Romulo
+- [x]  Atualizar pontos do usuário (backend) - Romulo
+- [x]  Inserção das URL (MEUS PONTOS) no sistema mobile - Juan
+- [x]  Inserção das URL (MEUS PONTOS) no sistema web - Romulo
+- [x]  Fazer evento no botão cadastro de Venda (mobile) - Juan // Tarefa Adiantanda da Sprint 3
+- [x]  Inserção de Cadastrar Vendas no Navigation Drawler Funcionando (mobile) - Juan
 
  
 ***
 ## 3. 13/04/2018 -  VENDA
 - [ ]  Cadastrar venda backend - Romulo
 - [ ]  Fazer evento no botão cadastro de Venda (web) - Romulo
-- [ ]  Fazer evento no botão cadastro de Venda (mobile) - Juan
+- [ ]  Ajustar os Floatings Buttons (mobile) - Juan
 - [ ]  Lista venda backend - Romulo
 - [ ]  Validacao dos campos da entidade vendas (web) - Romulo
 - [ ]  Validação dos campos da entidade vendas (mobile) - Arley
