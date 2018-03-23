@@ -16,7 +16,7 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 
 
 
-## 2. 23/03/2018 - MEUS PONTOS
+## 2. 23/03/2018 - MEUS PONTOS 10, 10, 10 🆗
 - [x]  Cadastrar pontos (backend) - Romulo
 - [x]  Listar pontos (backend) - Romulo
 - [x]  fazer evento no botão cadastrar pontos (mobile) - Arley
