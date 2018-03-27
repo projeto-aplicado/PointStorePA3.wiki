@@ -61,7 +61,10 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 - [ ] Confirmação da compra(backend) - Romulo
 ***
 ## 6. 25/05/2018
-- [ ]
+- [x]  Cadastro de Pontos e Exibição de Pontos na mesma tela (mobile) - Arley// Tarefa EXTRA requerida para Designer Aplicação
+* Criar o ArrayAdapter de Pontos
+* Criar o AdapterView_Pontos_layout.xml
+* Auteração no comportamento da atividade CadastrarPontos para reiniciar após cadastrar pontos
 - [ ]
 - [ ]
 - [ ]
