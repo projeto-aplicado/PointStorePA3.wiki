@@ -34,12 +34,12 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
  
 ***
 ## 3. 13/04/2018 -  VENDA
-- [ ]  Cadastrar venda backend - Romulo
-- [ ]  Fazer evento no botão cadastro de Venda (web) - Romulo
+- [x]  Cadastrar venda backend - Romulo
+- [x]  Fazer evento no botão cadastro de Venda (web) - Romulo
 - [ ]  Ajustar os Floatings Buttons (mobile) - Juan
 - [ ]  Lista venda backend - Romulo
 - [ ]  Validacao dos campos da entidade vendas (web) - Romulo
-- [ ]  Validação dos campos da entidade vendas (mobile) - Arley
+- [x]  Validação dos campos da entidade vendas (mobile) - Arley
 
 
 ***
