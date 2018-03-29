@@ -45,7 +45,7 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 ***
 ## 4. 27/04/2018 - LISTAR ANUNCIO E VALIDACAO DE CAMPOS MEUS PONTOS
 - [ ]  Montar a tela de anúncio com o metodo Listar venda (web) - Romulo
-- [ ]  Montar a tela de anúncio com o metodo Listar venda (mobile) - Arley
+- [x]  Montar a tela de anúncio com o metodo Listar venda (mobile) - Arley
 - [ ]  validação nos campos Meus Pontos (web) - Romulo
 - [ ]  validação nos campos Meus Pontos (mobile) - Juan
 - [ ]  Transicao  da tela Anuncios para Finalizar compra  (web) - Romulo
@@ -55,7 +55,8 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 
 ## 5. 11/05/2018 - FINALIZAR COMPRAR
 - [ ] Listar todas as informações daquele anuncios e informações do vendedor (Web) - Romulo
-- [ ] Listar todas as informações daquele anuncios e informações do vendedor (Mobile) - Arley
+- [x] Listar todas as informações daquele anuncios e informações do vendedor obs: já incluir
+Na Sprint de listar anúncio (Mobile) - Arley
 - [ ] Criar programacao para ao clicar no botão finalizar compra (Web) - Romulo
 - [ ] Criar programacao para ao clicar no botão finalizar compra (Mobile) - Juan
 - [ ] Confirmação da compra(backend) - Romulo
