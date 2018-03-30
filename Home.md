@@ -71,7 +71,7 @@ Na Sprint de listar anúncio (Mobile) - Arley
 * Criar o ArrayAdapter de Pontos
 * Criar o AdapterView_Pontos_layout.xml
 * Auteração no comportamento da atividade CadastrarPontos para reiniciar após cadastrar pontos
-- [ ] Padronizar o Layout de todas as telas do aplicativo (Mobile) - Juan
+- [x] Padronizar o Layout de todas as telas do aplicativo (Mobile) - Juan
 - [ ] 
 - [ ]
 - [ ]
