@@ -46,11 +46,11 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 ## 4. 27/04/2018 - LISTAR ANUNCIO E VALIDACAO DE CAMPOS MEUS PONTOS
 - [ ]  Montar a tela de anúncio com o metodo Listar venda (web) - Romulo
 - [x]  Montar a tela de anúncio com o metodo Listar venda (mobile) - Arley
-      * 👍 Implementar servico GET listar todas as vendas
-      * 👍 criação do adapter_view_listar_anuncio.xml
-      * 👍 alteração do content_listar_anuncios2.xml
-      * 👍 criação do objeto Vendas3.java, que carrega todos os dados de venda JSON
-      * 👍 criação do Adapter de vendas para layoutlistview personalizado
+ * 👍 Implementar servico GET listar todas as vendas
+ * 👍 criação do adapter_view_listar_anuncio.xml
+ * 👍 alteração do content_listar_anuncios2.xml
+ * 👍 criação do objeto Vendas3.java, que carrega todos os dados de venda JSON
+ * 👍 criação do Adapter de vendas para layoutlistview personalizado
 - [ ]  validação nos campos Meus Pontos (web) - Romulo
 - [ ]  validação nos campos Meus Pontos (mobile) - Juan
 - [ ]  Transicao  da tela Anuncios para Finalizar compra  (web) - Romulo
