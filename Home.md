@@ -52,7 +52,7 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
  * 👍 criação do objeto Vendas3.java, que carrega todos os dados de venda JSON
  * 👍 criação do Adapter de vendas para layoutlistview personalizado
 - [ ]  validação nos campos Meus Pontos (web) - Romulo
-- [ ]  validação nos campos Meus Pontos (mobile) - Juan
+- [x]  validação nos campos Meus Pontos (mobile) - Juan
 - [ ]  Transicao  da tela Anuncios para Finalizar compra  (web) - Romulo
 - [ ]  Transicao  da tela Anuncios para Finalizar compra  (Mobile) - Juan 
 ***
