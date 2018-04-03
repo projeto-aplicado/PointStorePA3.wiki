@@ -72,8 +72,8 @@ Na Sprint de listar anúncio (Mobile) - Arley
 * Criar o AdapterView_Pontos_layout.xml
 * Auteração no comportamento da atividade CadastrarPontos para reiniciar após cadastrar pontos
 - [x] Padronizar o Layout de todas as telas do aplicativo (Mobile) - Juan
+- [x] Exibição de Pontos na mesma tela de Cadastrar Vendas (mobile) - Juan// Tarefa EXTRA 
 - [ ] 
-- [ ]
 - [ ]
 ***
 ## 7. 08/06/2018
