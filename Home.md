@@ -77,8 +77,8 @@ Na Sprint de listar anúncio (Mobile) - Arley
 ***
 ## 7. 08/06/2018
 - [ ] Restringir usuário comprar o próprio anúncio (backend e web) Rômulo
-- [ ]
-- [ ]
-- [ ]
+- [ ] Excluir anúncio de venda (backend) Rômulo
+- [ ] Excluir anúncio de venda (Web) Rômulo
+- [ ] Excluir anúncio de venda (Mobile) Arley
 - [ ]
 ***
