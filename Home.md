@@ -74,11 +74,5 @@ Na Sprint de listar anúncio (Mobile) - Arley
 - [x] Padronizar o Layout de todas as telas do aplicativo (Mobile) - Juan
 - [x] Exibição de Pontos na mesma tela de Cadastrar Vendas (mobile) - Juan// Tarefa EXTRA  
 - [x] Restringir usuário comprar o próprio anúncio (mobile) Arley
-***
-## 7. 08/06/2018 Sprint Extra
-- [ ] Restringir usuário comprar o próprio anúncio (backend e web) Rômulo
-- [ ] Excluir anúncio de venda (backend) Rômulo
-- [ ] Excluir anúncio de venda (Web) Rômulo
-- [ ] Excluir anúncio de venda (Mobile) Arley
-- [ ]
+
 ***
