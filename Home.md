@@ -43,7 +43,7 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 
 
 ***
-## 4. 27/04/2018 - LISTAR ANUNCIO E VALIDACAO DE CAMPOS MEUS PONTOS
+## 4. 27/04/2018 - LISTAR ANUNCIO E VALIDACAO DE CAMPOS MEUS PONTOS - Entrega realizada 04/04/2018
 - [x]  Montar a tela de anúncio com o metodo Listar venda (web) - Romulo
 - [x]  Montar a tela de anúncio com o metodo Listar venda (mobile) - Arley
  * 👍 Implementar servico GET listar todas as vendas
@@ -58,7 +58,7 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 ***
 
 
-## 5. 11/05/2018 - FINALIZAR COMPRAR
+## 5. 11/05/2018 - FINALIZAR COMPRAR  - Entrega realizada 04/04/2018
 - [x] Listar todas as informações daquele anuncios e informações do vendedor (Web) - Romulo
 - [x] Listar todas as informações daquele anuncios e informações do vendedor obs: já incluir
 Na Sprint de listar anúncio (Mobile) - Arley
@@ -66,7 +66,7 @@ Na Sprint de listar anúncio (Mobile) - Arley
 - [x] Criar programacao para ao clicar no botão finalizar compra (Mobile) - Juan
 - [x] Confirmação da compra(backend) - Romulo
 ***
-## 6. 25/05/2018
+## 6. 25/05/2018 Sprint Extra  - Entrega realizada 04/04/2018
 - [x]  Cadastro de Pontos e Exibição de Pontos na mesma tela (mobile) - Arley// Tarefa EXTRA requerida para Designer Aplicação
 * Criar o ArrayAdapter de Pontos
 * Criar o AdapterView_Pontos_layout.xml
@@ -75,7 +75,7 @@ Na Sprint de listar anúncio (Mobile) - Arley
 - [x] Exibição de Pontos na mesma tela de Cadastrar Vendas (mobile) - Juan// Tarefa EXTRA  
 - [x] Restringir usuário comprar o próprio anúncio (mobile) Arley
 ***
-## 7. 08/06/2018
+## 7. 08/06/2018 Sprint Extra
 - [ ] Restringir usuário comprar o próprio anúncio (backend e web) Rômulo
 - [ ] Excluir anúncio de venda (backend) Rômulo
 - [ ] Excluir anúncio de venda (Web) Rômulo
