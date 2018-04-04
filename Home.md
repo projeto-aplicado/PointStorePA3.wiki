@@ -44,27 +44,27 @@ Esta parte do Projeto é dedicada aos documentos relacionados ao PointStore.
 
 ***
 ## 4. 27/04/2018 - LISTAR ANUNCIO E VALIDACAO DE CAMPOS MEUS PONTOS
-- [ ]  Montar a tela de anúncio com o metodo Listar venda (web) - Romulo
+- [x]  Montar a tela de anúncio com o metodo Listar venda (web) - Romulo
 - [x]  Montar a tela de anúncio com o metodo Listar venda (mobile) - Arley
  * 👍 Implementar servico GET listar todas as vendas
  * 👍 criação do adapter_view_listar_anuncio.xml
  * 👍 alteração do content_listar_anuncios2.xml
  * 👍 criação do objeto Vendas3.java, que carrega todos os dados de venda JSON
  * 👍 criação do Adapter de vendas para layoutlistview personalizado
-- [ ]  validação nos campos Meus Pontos (web) - Romulo
+- [x]  validação nos campos Meus Pontos (web) - Romulo
 - [x]  validação nos campos Meus Pontos (mobile) - Juan
-- [ ]  Transicao  da tela Anuncios para Finalizar compra  (web) - Romulo
-- [ ]  Transicao  da tela Anuncios para Finalizar compra  (Mobile) - Juan 
+- [x]  Transicao  da tela Anuncios para Finalizar compra  (web) - Romulo
+- [x]  Transicao  da tela Anuncios para Finalizar compra  (Mobile) - Juan 
 ***
 
 
 ## 5. 11/05/2018 - FINALIZAR COMPRAR
-- [ ] Listar todas as informações daquele anuncios e informações do vendedor (Web) - Romulo
+- [x] Listar todas as informações daquele anuncios e informações do vendedor (Web) - Romulo
 - [x] Listar todas as informações daquele anuncios e informações do vendedor obs: já incluir
 Na Sprint de listar anúncio (Mobile) - Arley
-- [ ] Criar programacao para ao clicar no botão finalizar compra (Web) - Romulo
-- [ ] Criar programacao para ao clicar no botão finalizar compra (Mobile) - Juan
-- [ ] Confirmação da compra(backend) - Romulo
+- [x] Criar programacao para ao clicar no botão finalizar compra (Web) - Romulo
+- [x] Criar programacao para ao clicar no botão finalizar compra (Mobile) - Juan
+- [x] Confirmação da compra(backend) - Romulo
 ***
 ## 6. 25/05/2018
 - [x]  Cadastro de Pontos e Exibição de Pontos na mesma tela (mobile) - Arley// Tarefa EXTRA requerida para Designer Aplicação
@@ -72,8 +72,7 @@ Na Sprint de listar anúncio (Mobile) - Arley
 * Criar o AdapterView_Pontos_layout.xml
 * Auteração no comportamento da atividade CadastrarPontos para reiniciar após cadastrar pontos
 - [x] Padronizar o Layout de todas as telas do aplicativo (Mobile) - Juan
-- [x] Exibição de Pontos na mesma tela de Cadastrar Vendas (mobile) - Juan// Tarefa EXTRA 
-- [ ] 
+- [x] Exibição de Pontos na mesma tela de Cadastrar Vendas (mobile) - Juan// Tarefa EXTRA  
 - [ ]
 ***
 ## 7. 08/06/2018
