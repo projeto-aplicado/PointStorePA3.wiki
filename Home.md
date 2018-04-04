@@ -73,10 +73,10 @@ Na Sprint de listar anúncio (Mobile) - Arley
 * Auteração no comportamento da atividade CadastrarPontos para reiniciar após cadastrar pontos
 - [x] Padronizar o Layout de todas as telas do aplicativo (Mobile) - Juan
 - [x] Exibição de Pontos na mesma tela de Cadastrar Vendas (mobile) - Juan// Tarefa EXTRA  
-- [ ]
+- [x] Restringir usuário comprar o próprio anúncio (mobile) Arley
 ***
 ## 7. 08/06/2018
-- [ ]
+- [ ] Restringir usuário comprar o próprio anúncio (backend e web) Rômulo
 - [ ]
 - [ ]
 - [ ]
